@@ -1,0 +1,76 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "Full blog content...",
+      "readTime": "5 Mins",
+      "author": {
+        "name": "Arjun Mehta",
+        "role": "Senior Financial Analyst",
+        "avatar": "https://github.com/shadcn.png"
+      }
+    },
+    {
+      "id": "2",
+      "title": "Understanding Tax Reforms",
+      "category": [
+        "REGULATIONS",
+        "TAX"
+      ],
+      "description": "A comprehensive breakdown of the new tax laws introduced this fiscal year and their impact on businesses.",
+      "date": "2026-01-05T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6863255/pexels-photo-6863255.jpeg",
+      "content": "Tax reforms are...",
+      "readTime": "8 Mins",
+      "author": {
+        "name": "Priya Sharma",
+        "role": "Tax Consultant",
+        "avatar": "https://github.com/shadcn.png"
+      }
+    },
+    {
+      "id": "3",
+      "title": "Soft Skills for Auditors",
+      "category": [
+        "SKILLS",
+        "AUDIT"
+      ],
+      "description": "Why technical knowledge isn't enough. Mastering communication and negotiation in your audits.",
+      "date": "2025-12-28T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg",
+      "content": "Soft skills are crucial...",
+      "readTime": "4 Mins",
+      "author": {
+        "name": "Rohan Gupta",
+        "role": "Audit Manager",
+        "avatar": "https://github.com/shadcn.png"
+      }
+    },
+    {
+      "id": "5c71",
+      "title": "Presentation Skills",
+      "description": "It all about tech learning in modern days.",
+      "content": "Full content descriptions",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "category": [
+        "LEARNING",
+        "EDUCATION"
+      ],
+      "readTime": "5 Mins",
+      "date": "2026-01-20T18:52:38.871Z",
+      "author": {
+        "name": "Current User",
+        "role": "Editor",
+        "avatar": "https://github.com/shadcn.png"
+      }
+    }
+  ]
+}
